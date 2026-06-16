@@ -1,0 +1,7 @@
+# Скопируйте в key.properties и заполните после создания keystore (keytool).
+# key.properties и *.jks в .gitignore — не коммитьте в git.
+
+storePassword=YOUR_STORE_PASSWORD
+keyPassword=YOUR_KEY_PASSWORD
+keyAlias=upload
+storeFile=upload-keystore.jks
